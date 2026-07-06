@@ -1,0 +1,49 @@
+# Geotechnicalengineering — Mississauga
+
+> Geotechnical engineering services in Mississauga, Canada.
+
+## Services
+- [Anchors](https://mississauga.geotechnicalengineering.co/anchors/)
+- [Atterberg Limits](https://mississauga.geotechnicalengineering.co/atterberg-limits/)
+- [Cbr Road](https://mississauga.geotechnicalengineering.co/cbr-road/)
+- [Cpt Test](https://mississauga.geotechnicalengineering.co/cpt-test/)
+- [Deep Excavations](https://mississauga.geotechnicalengineering.co/deep-excavations/)
+- [Excavation Monitoring](https://mississauga.geotechnicalengineering.co/excavation-monitoring/)
+- [Excavations](https://mississauga.geotechnicalengineering.co/excavations/)
+- [Flexible Pavement](https://mississauga.geotechnicalengineering.co/flexible-pavement/)
+- [Footings](https://mississauga.geotechnicalengineering.co/footings/)
+- [Foundations](https://mississauga.geotechnicalengineering.co/foundations/)
+- [Geophysics](https://mississauga.geotechnicalengineering.co/geophysics/)
+- [Grain Size](https://mississauga.geotechnicalengineering.co/grain-size/)
+- [Ground Improvement](https://mississauga.geotechnicalengineering.co/ground-improvement/)
+- [Grouting](https://mississauga.geotechnicalengineering.co/grouting/)
+- [In Situ Permeability](https://mississauga.geotechnicalengineering.co/in-situ-permeability/)
+- [Investigation](https://mississauga.geotechnicalengineering.co/investigation/)
+- [Lab In Situ](https://mississauga.geotechnicalengineering.co/lab-in-situ/)
+- [Laboratory](https://mississauga.geotechnicalengineering.co/laboratory/)
+- [Liquefaction](https://mississauga.geotechnicalengineering.co/liquefaction/)
+- [Masw](https://mississauga.geotechnicalengineering.co/masw/)
+- [Mat Foundations](https://mississauga.geotechnicalengineering.co/mat-foundations/)
+- [Plate Load Test](https://mississauga.geotechnicalengineering.co/plate-load-test/)
+- [Resistivity](https://mississauga.geotechnicalengineering.co/resistivity/)
+- [Retaining Walls](https://mississauga.geotechnicalengineering.co/retaining-walls/)
+- [Rigid Pavement](https://mississauga.geotechnicalengineering.co/rigid-pavement/)
+- [Road Geotechnics](https://mississauga.geotechnicalengineering.co/road-geotechnics/)
+- [Sand Cone Density](https://mississauga.geotechnicalengineering.co/sand-cone-density/)
+- [Seismic](https://mississauga.geotechnicalengineering.co/seismic/)
+- [Seismic Isolation](https://mississauga.geotechnicalengineering.co/seismic-isolation/)
+- [Seismic Refraction](https://mississauga.geotechnicalengineering.co/seismic-refraction/)
+- [Slope Stability](https://mississauga.geotechnicalengineering.co/slope-stability/)
+- [Slopes](https://mississauga.geotechnicalengineering.co/slopes/)
+- [Soft Ground Tunnels](https://mississauga.geotechnicalengineering.co/soft-ground-tunnels/)
+- [Spt Drilling](https://mississauga.geotechnicalengineering.co/spt-drilling/)
+- [Stone Columns](https://mississauga.geotechnicalengineering.co/stone-columns/)
+- [Test Pits](https://mississauga.geotechnicalengineering.co/test-pits/)
+- [Triaxial](https://mississauga.geotechnicalengineering.co/triaxial/)
+
+## Contact
+- Website: https://mississauga.geotechnicalengineering.co/
+
+## About
+This site provides geotechnical engineering services in Mississauga, Canada.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
